@@ -1,5 +1,3 @@
 ## First sprint
-meow
-hello
-murmur
-hi
+## Team
+# bodzey - Bohdan Cherniak
