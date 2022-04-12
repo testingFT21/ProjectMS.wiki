@@ -1,3 +1,3 @@
 ## First sprint
-## Team
-# bodzey - Bohdan Cherniak
+# Team
+## bodzey - Bohdan Cherniak
