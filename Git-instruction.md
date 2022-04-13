@@ -5,7 +5,7 @@ bugfix_numberOfTask_ShortNameOfTask_DeveloperName
 Do not fix the errors when you do feature task and it not depends for your feature. Create new task for this error.
 When you do big or important task create documentation of it (add to README.md file).
 When card is closed as a result it should have (one of this variants):
-* merged pull request
+* **merged pull request** (_while this is our option_)
 * links
 * presentation
 * short conclusion at the comments for this task.
@@ -35,14 +35,13 @@ When you create Pull Request you should add:
 After you created Pull Request you should add:
 
 * projects - our project
-* development - your card (issue)
+* development - your card (_**issue**_)
 
 
 ### How to review
 Click **Add your review**. 
 
-
-Firstly you should pull this branch to your local repository and run project. To copy name of branch click button with 2 rectangles.
+Firstly you should pull this branch to your local repository and testing project. To copy name of branch click button with 2 rectangles.
 
 
 Commands to copy and run project:
