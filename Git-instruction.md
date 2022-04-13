@@ -21,8 +21,6 @@ _You mustn't close empty card._
 
 ## Pull request
 
-***
-
 ### Settings 
 _Settings in the right part of Pull Request._
 
