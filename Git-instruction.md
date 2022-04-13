@@ -1,11 +1,12 @@
 ### Naming of branches:
 feature_numberOfTask_ShortNameOfTask_DeveloperName
+or
 bugfix_numberOfTask_ShortNameOfTask_DeveloperName
 ### Card
 Do not fix the errors when you do feature task and it not depends for your feature. Create new task for this error.
 When you do big or important task create documentation of it (add to README.md file).
 When card is closed as a result it should have (one of this variants):
-* **merged pull request** (_while this is our option_)
+* **merged pull request** (_until this is our option_)
 * links
 * presentation
 * short conclusion at the comments for this task.
