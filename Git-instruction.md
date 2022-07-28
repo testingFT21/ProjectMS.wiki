@@ -17,7 +17,7 @@ _You mustn't close empty card._
 1. When you start working with task, it must be in the column **InProgress**.
 1. When you done task, it must be in the column Review in **Progress**
 1. When Review approved card must be in the column **Reviewer approved**
-1. When you finish working with task you should click on Close issue button (at the bottom of card) and your card should be in the column **Done**.
+1. When you finish working with task you should click on **Close issue** button (at the bottom of card) and your card should be in the column **Done**.
 
 
 ## Pull request
